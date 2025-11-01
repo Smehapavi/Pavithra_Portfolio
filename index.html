@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavithra Subramani - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #17191A;
+            --secondary-bg: #17191A;
+            --text-color: #B8B8CA;
+            --accent-bg: #272930;
+        }
+        body {
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+        }
+        .section-bg {
+            background-color: var(--secondary-bg);
+        }
+        .card-bg {
+            background-color: var(--accent-bg);
+            transition: background-color 0.3s ease;
+        }
+        .card-bg:hover {
+            background-color: #121315;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="card-bg shadow-md sticky top-0 z-10">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center space-x-8 py-4">
+                <a href="#header" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Home</a>
+                <a href="#education" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Education</a>
+                <a href="#skills" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Skills</a>
+                <a href="#coding-profiles" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Coding Profiles</a>
+                <a href="#internship" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Internship</a>
+                <a href="#projects" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Projects</a>
+                <a href="#achievements" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Achievements</a>
+                <a href="#certifications" class="text-[#B8B8CA] hover:text-[#121315] transition duration-300">Certifications</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header id="header" class="section-bg py-20">
+        <div class="container mx-auto px-4 text-center">
+            <img src="C:\Users\HP\OneDrive\Pictures\pavi_port.jpg" alt="Pavithra Subramani" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-[#B8B8CA]">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 text-[#B8B8CA]">Pavithra Subramani</h1>
+            <p class="text-xl md:text-2xl mb-6 text-[#B8B8CA]">Enthusiastic and hardworking fresher eager to start a career in software development, aiming to leverage my potential and commitment to deliver quality results and grow within a forward-thinking organization.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="tel:+919042197749" class="text-[#B8B8CA] hover:text-[#121315]"><i class="fas fa-phone"></i> +91 9042197749</a>
+                <a href="mailto:pavithra.s2023ece@sece.ac.in" class="text-[#B8B8CA] hover:text-[#121315]"><i class="fas fa-envelope"></i> pavithra.s2023ece@sece.ac.in</a>
+                <a href="#" class="text-[#B8B8CA] hover:text-[#121315]"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="text-[#B8B8CA] hover:text-[#121315]"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Education -->
+    <section id="education" class="py-16 section-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Education</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Sri Eshwar College of Engineering</h3>
+                    <p class="text-[#B8B8CA]">B.E (ECE) - CGPA: 8.34 (upto 4th sem)</p>
+                    <p class="text-[#B8B8CA]">2023-2027</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Senthil Matric Higher Secondary School</h3>
+                    <p class="text-[#B8B8CA]">HSC - 90.8%</p>
+                    <p class="text-[#B8B8CA]">2021-2023</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Unity Matric Higher Secondary School</h3>
+                    <p class="text-[#B8B8CA]">SSLC - PASS</p>
+                    <p class="text-[#B8B8CA]">2020-2021</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-16 card-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Skills</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-[#B8B8CA]">Programming</h3>
+                    <ul class="space-y-2 text-[#B8B8CA]">
+                        <li><span class="font-medium">Java:</span> Advanced</li>
+                        <li><span class="font-medium">C:</span> Advanced</li>
+                        <li><span class="font-medium">Python:</span> Basics</li>
+                    </ul>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-[#B8B8CA]">Core Concepts</h3>
+                    <ul class="space-y-2 text-[#B8B8CA]">
+                        <li>Data Structures and Algorithms</li>
+                        <li>OOPs</li>
+                    </ul>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-[#B8B8CA]">Web Development</h3>
+                    <ul class="space-y-2 text-[#B8B8CA]">
+                        <li>HTML | CSS | JavaScript</li>
+                        <li>React | Node.js | Express.js</li>
+                    </ul>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-[#B8B8CA]">Database</h3>
+                    <ul class="space-y-2 text-[#B8B8CA]">
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-[#B8B8CA]">Frameworks</h3>
+                    <ul class="space-y-2 text-[#B8B8CA]">
+                        <li>Django</li>
+                        <li>MERN Stack</li>
+                        <li>Springboot</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coding Profiles -->
+    <section id="coding-profiles" class="py-16 section-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Coding Profiles</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">LeetCode</h3>
+                    <p class="text-[#B8B8CA]">Solved 150+ problems</p>
+                    <p class="text-[#B8B8CA]">Max Rating: 1,600 | Global Rank: 10,90,952</p>
+                    <a href="#" class="text-[#B8B8CA] hover:text-[#121315]">Link</a>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">HackerRank</h3>
+                    <p class="text-[#B8B8CA]">Badges: Silver (Java, Python, Problem Solving), Gold (C), Bronze (SQL)</p>
+                    <p class="text-[#B8B8CA]">Hackos: 5200+</p>
+                    <a href="#" class="text-[#B8B8CA] hover:text-[#121315]">Link</a>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">CodeChef</h3>
+                    <p class="text-[#B8B8CA]">Solved 600+ problems, Rating: 1025</p>
+                    <p class="text-[#B8B8CA]">Certifications: LinkedLists, 500+ days streak</p>
+                    <a href="#" class="text-[#B8B8CA] hover:text-[#121315]">Link</a>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">SkillRack</h3>
+                    <p class="text-[#B8B8CA]">Solved 1000+ problems</p>
+                    <p class="text-[#B8B8CA]">Certifications: Java Basics, SQL Basics</p>
+                    <a href="#" class="text-[#B8B8CA] hover:text-[#121315]">Link</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship -->
+    <section id="internship" class="py-16 card-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Internship</h2>
+            <div class="grid md:grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">RAMPeX Technologies - 2025</h3>
+                    <p class="text-[#B8B8CA] mb-4">Developed scalable web applications using Spring Boot and React with responsive UI/UX and efficient API integration. Gained experience in full-stack development, database management, and cloud deployment.</p>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">RV TECH - 2025</h3>
+                    <p class="text-[#B8B8CA] mb-4">Worked on full-stack web application development using the MERN stack, implementing optimized RESTful APIs and interactive front-end designs. Strengthened skills in database management, authentication, and real-time updates, contributing to high-performance, user-centric applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-16 section-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Projects</h2>
+            <div class="grid md:grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">LoanEMI Calculator - 2025</h3>
+                    <p class="text-[#B8B8CA] mb-4">Developed and hosted a full-stack Loan EMI Calculator using Spring Boot, React, and JWT authentication. Implemented secure REST APIs, responsive UI/UX, and database integration for real-time EMI computation.</p>
+                    <p class="text-[#B8B8CA]"><strong>Tech Stack:</strong> Spring Boot, React, JWT Authentication, MySQL, REST API, Deployment (Cloud/Hosting)</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">BlogYou - 2025</h3>
+                    <p class="text-[#B8B8CA] mb-4">Developed a full-stack blogging platform (BlogYou) using the MERN stack with JWT authentication. Implemented secure APIs, responsive UI/UX, and MongoDB integration for scalable blog creation and management.</p>
+                    <p class="text-[#B8B8CA]"><strong>Tech Stack:</strong> MERN (MongoDB, Express.js, React, Node.js), JWT Authentication, REST API</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">AdHub - 2025</h3>
+                    <p class="text-[#B8B8CA] mb-4">Built an ad management platform like Google Ads for creating, managing, and tracking campaigns. Integrated real-time analytics, targeting, and optimization to boost reach and engagement.</p>
+                    <p class="text-[#B8B8CA]"><strong>Tech Stack:</strong> MongoDB, Express.js, React.js, Node.js (MERN), JWT, AWS</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">FarmChat - 2024</h3>
+                    <p class="text-[#B8B8CA] mb-4">Developed a Django-based platform combining real-time chat for farmers with an integrated e-commerce solution. Implemented Django Channels for messaging and JWT for secure authentication.</p>
+                    <p class="text-[#B8B8CA]"><strong>Tech Stack:</strong> Django (Python), Django Channels, PostgreSQL / MySQL, JWT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="py-16 card-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Achievements</h2>
+            <div class="grid md:grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Project Expo 2025</h3>
+                    <p class="text-[#B8B8CA]">Clinched 1st place in the Second Year Project Expo exclusively held for Second Year students</p>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Young Turks</h3>
+                    <p class="text-[#B8B8CA]">Scored 94.22% percentile in Naukri Campus Young Turks, India's Largest skill contest</p>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Code Fiesta 2024</h3>
+                    <p class="text-[#B8B8CA]">Secured 5th position in Code Fiesta, a coding competition hosted at Sri Eshwar College of Engineering</p>
+                </div>
+                <div class="section-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Sprintathon 2025</h3>
+                    <p class="text-[#B8B8CA]">Shortlisted at top 100 among 3200+ teams at National Level Hackathon conducted by St. Joseph College of Engineering</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="py-16 section-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-[#B8B8CA]">Certifications</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Programming in Java</h3>
+                    <p class="text-[#B8B8CA]">NPTEL - 2025</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Full-Stack Development</h3>
+                    <p class="text-[#B8B8CA]">Simplilearn - 2025</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">HTML and CSS in depth</h3>
+                    <p class="text-[#B8B8CA]">Meta - 2025</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Java Programming- Beginner to Master</h3>
+                    <p class="text-[#B8B8CA]">Udemy - 2024</p>
+                </div>
+                <div class="card-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2 text-[#B8B8CA]">Mastering Data Structures & Algorithms using C and C++</h3>
+                    <p class="text-[#B8B8CA]">Udemy - 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="card-bg text-[#B8B8CA] py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Pavithra Subramani. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
